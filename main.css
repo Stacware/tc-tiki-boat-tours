@@ -354,6 +354,31 @@ a:hover {
 	margin: 0;
 }
 
+.tiki-sign {
+	display: block;
+	width: 100%;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.tiki-sign text {
+	text-anchor: middle;
+	paint-order: stroke;
+	stroke-linejoin: round;
+}
+
+.sign-flame {
+	transform-box: fill-box;
+	transform-origin: bottom;
+	animation: sign-flicker 1.6s ease-in-out infinite;
+}
+
+@keyframes sign-flicker {
+	50% {
+		transform: scale(0.92, 1.12);
+	}
+}
+
 .tours-cta {
 	text-align: center;
 	margin: 2rem 0;
@@ -578,10 +603,47 @@ a:hover {
 	box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
 }
 
-.location-map img {
+.location-map svg {
+	display: block;
 	width: 100%;
 	height: auto;
-	display: block;
+}
+
+.location-map text {
+	text-anchor: middle;
+}
+
+.map-title {
+	font-family: var(--heading-font);
+}
+
+.map-text {
+	font-family: var(--body-font);
+	font-weight: 700;
+}
+
+.map-road {
+	paint-order: stroke;
+	stroke: #cdeab4;
+	stroke-width: 5px;
+	stroke-linejoin: round;
+}
+
+.map-boat {
+	animation: map-bob 4s ease-in-out infinite;
+}
+
+@keyframes map-bob {
+	50% {
+		transform: translateY(5px) rotate(2deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.map-boat,
+	.sign-flame {
+		animation: none;
+	}
 }
 
 /* Contact Section */
