@@ -364,22 +364,43 @@ a:hover {
 	margin-top: auto;
 }
 
+.gift-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 2rem;
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+.gift-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 1.5rem;
+	text-align: center;
+	background-color: var(--light-blue);
+	border-radius: 15px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.gift-card > a:first-of-type,
 .tiki-sign {
 	display: block;
 	width: 100%;
-	max-width: 600px;
-	margin: 0 auto;
+	max-width: 420px;
+}
+
+.gift-card p {
+	margin: 1rem 0;
+	font-size: 1.1rem;
+	font-weight: 600;
+	color: var(--dark-blue);
 }
 
 .tiki-sign text {
 	text-anchor: middle;
 	paint-order: stroke;
 	stroke-linejoin: round;
-}
-
-.sign-link:hover,
-.sign-link:focus-visible {
-	filter: brightness(1.08) drop-shadow(0 6px 6px rgba(0, 0, 0, 0.25));
 }
 
 .sign-flame {
