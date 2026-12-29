@@ -260,6 +260,8 @@ a:hover {
 }
 
 .tour-card {
+	display: flex;
+	flex-direction: column;
 	background-color: var(--light-blue);
 	border-radius: 15px !important;
 	/* overflow: hidden; */
@@ -315,6 +317,10 @@ a:hover {
 }
 
 .tour-body {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 	padding: 1.5rem;
 	text-align: center;
 }
@@ -351,7 +357,11 @@ a:hover {
 .tour-description {
 	color: #555;
 	line-height: 1.5;
-	margin: 0;
+	margin: 0 0 1.25rem;
+}
+
+.tour-book {
+	margin-top: auto;
 }
 
 .tiki-sign {
@@ -365,6 +375,11 @@ a:hover {
 	text-anchor: middle;
 	paint-order: stroke;
 	stroke-linejoin: round;
+}
+
+.sign-link:hover,
+.sign-link:focus-visible {
+	filter: brightness(1.08) drop-shadow(0 6px 6px rgba(0, 0, 0, 0.25));
 }
 
 .sign-flame {
